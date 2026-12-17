@@ -6,7 +6,10 @@
 
 |      | Hardware | Software | Remark |
 | ---- | -------- | -------- | ------ |
-| 1    | V1.0     | V1.0     | latest |
+| 1    | V1.0     | V1.0     | old |
+| 2    | V1.2     | V1.2     | latest |
+
+Version 1.2(Driver Chip UC8276C)
 
 ### 3, product information
 
